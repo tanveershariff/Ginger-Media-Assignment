@@ -1,0 +1,27 @@
+{
+  "name": "intelligent-media-pipeline",
+  "version": "1.0.0",
+  "description": "Backend API for vehicle image processing with AI-powered quality analysis",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "init-db": "node scripts/init-db.js",
+    "seed": "node scripts/seed.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.11.3",
+    "bullmq": "^5.1.0",
+    "ioredis": "^5.3.2",
+    "sharp": "^0.33.2",
+    "@google/generative-ai": "^0.21.0",
+    "dotenv": "^16.3.1",
+    "uuid": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
